@@ -229,3 +229,11 @@ pip install "git+https://github.com/chopmob-cloud/algovoi-recurr.git#subdirector
 ## License
 
 Apache-2.0. See [LICENSE](./LICENSE) and [NOTICE](./NOTICE).
+
+## Related
+
+<!-- related:begin -->
+- [`recurr-hosted-page`](https://github.com/chopmob-cloud/recurr-hosted-page): the hosted authorisation page for Tier 2 recurring payments
+- [`algovoi-keystone`](https://github.com/chopmob-cloud/algovoi-keystone): the Keystone L2 SDK for building, governing and verifying agent actions
+- [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate): the JCS (RFC 8785) canonicalisation substrate underneath
+<!-- related:end -->
